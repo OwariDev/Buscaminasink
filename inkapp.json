@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "app_id": "buscaminas",
+      "name": "Buscaminas / Minesweeper",
+      "version": "0.3.0",
+      "description": "Bilingual Minesweeper: three named fields, random rectangular boards, always-safe first tap, no-guess checked, classic face, drawn in code.",
+      "devices": [
+        "X4 Pro"
+      ],
+      "category": "games",
+      "package": "https://github.com/OwariDev/Buscaminasink/releases/latest/download/buscaminas.xtapp",
+      "icon": "publish/icon-512.png",
+      "screenshots": [
+        "publish/screenshots/02-menu-es.png",
+        "publish/screenshots/04-partida-preocupada.png",
+        "publish/screenshots/06-derrota.png",
+        "publish/screenshots/07-victoria.png"
+      ],
+      "homepage": "https://github.com/OwariDev/Buscaminasink",
+      "license": "MIT"
+    }
+  ]
+}
